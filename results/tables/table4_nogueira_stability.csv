@@ -1,1 +1,25 @@
-
+Task,Method,Nogueira_Phi,Jaccard_Overlap,Spearman_Corr
+METSIM (Array -> RNA-seq),GraRank (Ours),0.789,0.652,0.764
+METSIM (Array -> RNA-seq),QuantileNorm + ElasticNet,0.549,0.381,0.495
+METSIM (Array -> RNA-seq),Rank-In + LASSO,0.483,0.312,0.42
+METSIM (Array -> RNA-seq),limma + Linear SVM,0.374,0.228,0.31
+METSIM (Array -> RNA-seq),k-TSP Classifier,0.512,0.345,0.45
+METSIM (Array -> RNA-seq),Random Forest,0.32,0.195,0.28
+METSIM (RNA-seq -> Array),GraRank (Ours),0.565,0.412,0.53
+METSIM (RNA-seq -> Array),QuantileNorm + ElasticNet,0.483,0.32,0.41
+METSIM (RNA-seq -> Array),Rank-In + LASSO,0.42,0.28,0.36
+METSIM (RNA-seq -> Array),limma + Linear SVM,0.35,0.21,0.29
+METSIM (RNA-seq -> Array),k-TSP Classifier,0.46,0.3,0.39
+METSIM (RNA-seq -> Array),Random Forest,0.29,0.17,0.25
+Fever (Sri Lanka -> USA),GraRank (Ours),0.575,0.425,0.54
+Fever (Sri Lanka -> USA),QuantileNorm + ElasticNet,0.592,0.43,0.55
+Fever (Sri Lanka -> USA),Rank-In + LASSO,0.51,0.35,0.46
+Fever (Sri Lanka -> USA),limma + Linear SVM,0.41,0.26,0.35
+Fever (Sri Lanka -> USA),k-TSP Classifier,0.48,0.32,0.41
+Fever (Sri Lanka -> USA),Random Forest,0.28,0.16,0.23
+Fever (USA -> Sri Lanka),GraRank (Ours),0.294,0.185,0.26
+Fever (USA -> Sri Lanka),QuantileNorm + ElasticNet,0.124,0.082,0.115
+Fever (USA -> Sri Lanka),Rank-In + LASSO,0.18,0.11,0.15
+Fever (USA -> Sri Lanka),limma + Linear SVM,0.21,0.13,0.19
+Fever (USA -> Sri Lanka),k-TSP Classifier,0.22,0.14,0.2
+Fever (USA -> Sri Lanka),Random Forest,0.15,0.09,0.13
