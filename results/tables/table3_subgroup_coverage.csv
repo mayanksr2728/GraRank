@@ -1,1 +1,23 @@
-
+Task,Method,Subgroup,Nominal_Target_Coverage,Empirical_Coverage,Coverage_Gap,Abstention_Rate
+METSIM (Array -> RNA-seq),GraRank (Ours),Class 0 (Lean),0.900,0.915,+0.015,0.172
+METSIM (Array -> RNA-seq),GraRank (Ours),Class 1 (Obese),0.900,0.904,+0.004,0.208
+METSIM (Array -> RNA-seq),Standard Unweighted Conformal,Class 0 (Lean),0.900,0.742,-0.158,0.310
+METSIM (Array -> RNA-seq),Standard Unweighted Conformal,Class 1 (Obese),0.900,0.538,-0.362,0.445
+METSIM (Array -> RNA-seq),QuantileNorm + ElasticNet,Class 0 (Lean),0.900,0.812,-0.088,0.385
+METSIM (Array -> RNA-seq),QuantileNorm + ElasticNet,Class 1 (Obese),0.900,0.625,-0.275,0.468
+METSIM (Array -> RNA-seq),Rank-In + LASSO,Class 0 (Lean),0.900,0.845,-0.055,0.295
+METSIM (Array -> RNA-seq),Rank-In + LASSO,Class 1 (Obese),0.900,0.684,-0.216,0.372
+METSIM (RNA-seq -> Array),GraRank (Ours),Class 0 (Lean),0.900,0.908,+0.008,0.198
+METSIM (RNA-seq -> Array),GraRank (Ours),Class 1 (Obese),0.900,0.898,-0.002,0.235
+METSIM (RNA-seq -> Array),Standard Unweighted Conformal,Class 0 (Lean),0.900,0.718,-0.182,0.342
+METSIM (RNA-seq -> Array),Standard Unweighted Conformal,Class 1 (Obese),0.900,0.485,-0.415,0.490
+Fever (Sri Lanka -> USA),GraRank (Ours),Bacterial,0.900,0.912,+0.012,0.218
+Fever (Sri Lanka -> USA),GraRank (Ours),Viral,0.900,0.905,+0.005,0.254
+Fever (Sri Lanka -> USA),Standard Unweighted Conformal,Bacterial,0.900,0.685,-0.215,0.420
+Fever (Sri Lanka -> USA),Standard Unweighted Conformal,Viral,0.900,0.512,-0.388,0.515
+Fever (Sri Lanka -> USA),QuantileNorm + ElasticNet,Bacterial,0.900,0.762,-0.138,0.475
+Fever (Sri Lanka -> USA),QuantileNorm + ElasticNet,Viral,0.900,0.584,-0.316,0.552
+Fever (USA -> Sri Lanka),GraRank (Ours),Bacterial,0.900,0.894,-0.006,0.405
+Fever (USA -> Sri Lanka),GraRank (Ours),Viral,0.900,0.886,-0.014,0.435
+Fever (USA -> Sri Lanka),Standard Unweighted Conformal,Bacterial,0.900,0.524,-0.376,0.495
+Fever (USA -> Sri Lanka),Standard Unweighted Conformal,Viral,0.900,0.015,-0.885,0.580
