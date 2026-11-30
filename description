@@ -1,0 +1,31 @@
+Package: GraRank
+Type: Package
+Title: Joint Rank-Preserving Riemannian Procrustes Alignment
+Version: 0.1.0
+Authors@R: c(
+    person("Mayank", "Singh", role = c("aut", "cre"), email = "mayanksr2728@gmail.com"),
+    person("Kakoli", "Banerjee", role = c("aut"), email = "kakoli.banerjee@department.edu")
+  )
+Description: Provides an inductive, leakage-free domain adaptation pipeline for cross-platform transcriptomic classification. Combines within-sample relative rank transforms, Riemannian geodesic midpoint projection on Grassmann manifolds, subspace leverage pre-filtering, and Mondrian-BBSE conformal calibration.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.2.3
+Depends:
+    R (>= 4.3.0)
+Imports:
+    GEOquery,
+    Biobase,
+    AnnotationDbi,
+    org.Hs.eg.db,
+    glmnet,
+    e1071,
+    pROC,
+    MASS,
+    Matrix,
+    ggplot2,
+    dplyr
+Suggests:
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown,
+    sva
