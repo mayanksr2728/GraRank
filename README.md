@@ -45,3 +45,61 @@ GraRank/
 │   └── figures/                     # Publication figures
 ├── LICENSE                          # MIT Open-Source License
 └── README.md                        # Main repository documentation
+
+
+---
+
+## 💻 **Installation & Quickstart**
+
+### **1. Prerequisites**
+Requires R version **4.3.0** or higher. Install dependencies in R:
+
+```r
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install(c("GEOquery", "limma", "org.Hs.eg.db", "AnnotationDbi", "sva"))
+install.packages(c("glmnet", "e1071", "pROC", "MASS", "Matrix", "ggplot2", "dplyr"))
+```
+
+### **2. Clone Repository**
+
+```bash
+git clone [https://github.com/mayanksr2728/GraRank.git](https://github.com/mayanksr2728/GraRank.git)
+cd GraRank
+```
+
+### **3. Run Benchmark Pipeline**
+
+```r
+source("R/master_pipeline-v2.R")
+
+# Execute benchmark transfer
+results <- run_grarank_benchmark(
+  source_id  = "GSE20194",
+  target_id  = "GSE25066",
+  k_subspace = 10,
+  alpha      = 0.10
+)
+
+cat("Marginal Coverage:", results$coverage_marginal, "\n")
+cat("Expected Calibration Error (ECE):", results$ece, "\n")
+```
+
+---
+
+## 📊 **Multi-Cohort Benchmark Results Summary**
+
+| Task / Transfer | Method | ROC AUC | Accuracy | ECE | Coverage (Target 90%) | Null Permutation AUC |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **METSIM (Array $\to$ RNA-seq)** | **GraRank (JR-RPA)** | **0.968** | **82.6%** | **0.082** | **91.2%** | **0.407** |
+| METSIM (Array $\to$ RNA-seq) | QuantileNorm + ElasticNet | 0.836 | 71.5% | 0.215 | 89.7% | 0.500 |
+| METSIM (Array $\to$ RNA-seq) | Rank-In + LASSO | 0.889 | 77.5% | 0.126 | 89.7% | 0.500 |
+| METSIM (Array $\to$ RNA-seq) | $k$-TSP Pair Classifier | 0.926 | 80.4% | 0.140 | 94.6% | 0.500 |
+| **Fever (Sri Lanka $\to$ USA)** | **GraRank (JR-RPA)** | **0.862** | **73.5%** | **0.098** | **90.9%** | **0.436** |
+
+---
+
+## 📄 **License**
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
