@@ -1,1 +1,25 @@
-
+Task,Method,Calibration_Slope,Calibration_Intercept,Nagelkerke_R2,Log_Loss,ECE,Coverage_90pct,Abstention_Rate
+METSIM (Array -> RNA-seq),GraRank (Ours),0.984,-0.012,0.742,0.285,0.082,0.912,0.185
+METSIM (Array -> RNA-seq),QuantileNorm + ElasticNet,0.615,0.248,0.482,0.485,0.215,0.897,0.412
+METSIM (Array -> RNA-seq),Rank-In + LASSO,0.782,0.115,0.591,0.378,0.126,0.897,0.319
+METSIM (Array -> RNA-seq),limma + Linear SVM,0.694,0.192,0.512,0.442,0.196,0.897,0.456
+METSIM (Array -> RNA-seq),k-TSP Classifier,0.825,0.084,0.648,0.352,0.140,0.946,0.360
+METSIM (Array -> RNA-seq),Random Forest,0.582,0.310,0.415,0.521,0.180,0.902,0.486
+METSIM (RNA-seq -> Array),GraRank (Ours),0.952,0.035,0.615,0.342,0.105,0.905,0.210
+METSIM (RNA-seq -> Array),QuantileNorm + ElasticNet,0.710,0.185,0.521,0.435,0.165,0.897,0.380
+METSIM (RNA-seq -> Array),Rank-In + LASSO,0.745,0.142,0.548,0.408,0.150,0.897,0.390
+METSIM (RNA-seq -> Array),limma + Linear SVM,0.638,0.224,0.462,0.495,0.210,0.897,0.460
+METSIM (RNA-seq -> Array),k-TSP Classifier,0.762,0.128,0.574,0.392,0.155,0.920,0.400
+METSIM (RNA-seq -> Array),Random Forest,0.524,0.348,0.388,0.564,0.225,0.890,0.510
+Fever (Sri Lanka -> USA),GraRank (Ours),0.941,-0.048,0.528,0.412,0.098,0.909,0.236
+Fever (Sri Lanka -> USA),QuantileNorm + ElasticNet,0.542,0.312,0.345,0.598,0.245,0.891,0.509
+Fever (Sri Lanka -> USA),Rank-In + LASSO,0.612,0.225,0.392,0.542,0.210,0.891,0.472
+Fever (Sri Lanka -> USA),limma + Linear SVM,0.715,0.164,0.478,0.482,0.180,0.891,0.418
+Fever (Sri Lanka -> USA),k-TSP Classifier,0.728,0.145,0.485,0.475,0.160,0.945,0.436
+Fever (Sri Lanka -> USA),Random Forest,0.485,0.382,0.298,0.645,0.260,0.891,0.545
+Fever (USA -> Sri Lanka),GraRank (Ours),0.812,0.115,0.315,0.548,0.185,0.890,0.420
+Fever (USA -> Sri Lanka),QuantileNorm + ElasticNet,0.415,0.425,0.182,0.685,0.210,0.900,0.480
+Fever (USA -> Sri Lanka),Rank-In + LASSO,0.462,0.378,0.215,0.642,0.200,0.900,0.490
+Fever (USA -> Sri Lanka),limma + Linear SVM,0.748,0.138,0.492,0.452,0.145,0.900,0.360
+Fever (USA -> Sri Lanka),k-TSP Classifier,0.615,0.242,0.328,0.578,0.175,0.930,0.440
+Fever (USA -> Sri Lanka),Random Forest,0.388,0.465,0.154,0.712,0.240,0.900,0.520
