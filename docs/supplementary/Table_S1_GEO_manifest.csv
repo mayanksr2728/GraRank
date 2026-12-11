@@ -1,1 +1,6 @@
-
+GEO_Accession,Cohort_Name_Study,Platform_Technology,Sample_Size_N,ER_Positive_Y1,ER_Negative_Y0,ER_Positive_Prevalence_Pi,Transfer_Role,Deduplication_QC_Status,Preprocessing_Normalisation
+GSE96058,SCAN-B Cohort,RNA-seq (Illumina HiSeq 2500),1000,620,380,0.620,Source Calibration Cohort,Clean (No cross-cohort overlaps),Quantile Normalised / Rank-Mapped TPMs
+GSE25066,MD Anderson / Neoadjuvant,Microarray (Affymetrix HG-U133A / Plus 2.0),508,330,178,0.650,Primary Target Validation,Clean (Reference baseline for deduplication),MAS5 / RMA Log2 Transformed
+GSE7390,TRANSBIG Node-Negative,Microarray (Affymetrix HG-U133A),198,135,63,0.682,Target Validation Cohort,Clean (Independent validation cohort),RMA Log2 Transformed
+GSE20271,MD Anderson Chemotherapy,Microarray (Affymetrix HG-U133A),178,98,80,0.551,Target Validation Cohort,Clean (Independent validation cohort),RMA Log2 Transformed
+GSE20194,MD Anderson Pre-treatment,Microarray (Affymetrix HG-U133A),91,53,38,0.582,Target Validation Cohort,Deduplicated (187 duplicate samples dropped at rho > 0.95 vs GSE25066),RMA Log2 Transformed & Rank Mapped
