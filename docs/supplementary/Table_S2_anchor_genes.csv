@@ -1,1 +1,31 @@
-
+Feature_ID,Gene_Symbol,Affymetrix_Probe_ID,Ensembl_Gene_ID,Gene_Name,Biological_Pathway,Cross_Platform_Rank_Corr,Stability_Tier,Filter_Status
+Gene_01,ESR1,205225_at,ENSG00000091831,Estrogen Receptor 1,ER Signaling / Luminal,0.982,High,Included
+Gene_02,PGR,208305_at,ENSG00000082146,Progesterone Receptor,ER Signaling / Luminal,0.965,High,Included
+Gene_03,FOXA1,204667_at,ENSG00000129514,Forkhead Box A1,Luminal Pioneer Factor,0.958,High,Included
+Gene_04,GATA3,209602_s_at,ENSG00000107404,GATA Binding Protein 3,Luminal Transcription Factor,0.971,High,Included
+Gene_05,ERBB2,216836_s_at,ENSG00000141736,erb-b2 Receptor Tyrosine Kinase 2,HER2 Amplicon,0.949,High,Included
+Gene_06,NAT1,206034_at,ENSG00000171428,N-Acetyltransferase 1,Luminal Co-factor,0.938,High,Included
+Gene_07,XBP1,200670_at,ENSG00000100219,X-Box Binding Protein 1,ER Stress / Luminal,0.944,High,Included
+Gene_08,SLC39A6,202088_at,ENSG00000124640,Solute Carrier Family 39 Member 6,Luminal Membrane Transporter,0.952,High,Included
+Gene_09,MAPT,203928_s_at,ENSG00000186868,Microtubule Associated Protein Tau,Microtubule Dynamics,0.931,High,Included
+Gene_10,BAG1,201084_s_at,ENSG00000105229,BCL2 Associated Athanogene 1,Anti-Apoptosis / Luminal,0.925,High,Included
+Gene_11,BCL2,203685_at,ENSG00000171791,BCL2 Apoptosis Regulator,Anti-Apoptosis,0.961,High,Included
+Gene_12,BLVRA,202499_s_at,ENSG00000054938,Biliverdin Reductase A,Heme Metabolism / Luminal,0.918,Moderate,Included
+Gene_13,CCND1,208712_at,ENSG00000110090,Cyclin D1,Cell Cycle / G1-S,0.940,High,Included
+Gene_14,CDH1,201131_s_at,ENSG00000039068,Cadherin 1 (E-Cadherin),Cell Adhesion,0.935,High,Included
+Gene_15,KRT19,201650_at,ENSG00000171345,Keratin 19,Luminal Epithelial Marker,0.968,High,Included
+Gene_16,MYC,202431_s_at,ENSG00000136997,MYC Proto-Oncogene,Proliferation / Basal-like,0.912,Moderate,Included
+Gene_17,SCUBE2,219197_s_at,ENSG00000120942,Signal Peptide CUB Domain 2,Luminal Secreted Factor,0.954,High,Included
+Gene_18,STC2,203413_at,ENSG00000113739,Stanniocalcin 2,Estrogen-Responsive Factor,0.947,High,Included
+Gene_19,MKI67,212022_s_at,ENSG00000148773,Marker of Proliferation Ki-67,Proliferation Index,0.963,High,Included
+Gene_20,BIRC5,202095_s_at,ENSG00000089685,Baculoviral IAP Repeat Containing 5,Survivin / Proliferation,0.951,High,Included
+Gene_21,CCNB1,214710_s_at,ENSG00000134057,Cyclin B1,Cell Cycle / G2-M,0.946,High,Included
+Gene_22,CDC20,202870_s_at,ENSG00000117399,Cell Division Cycle 20,Anaphase Promoting Complex,0.939,High,Included
+Gene_23,CDCA1,204822_at,ENSG00000143228,Cell Division Cycle Associated 1 (NUF2),Kinetochore Complex,0.927,Moderate,Included
+Gene_24,CEP55,218355_at,ENSG00000138180,Centrosomal Protein 55,Cytokinesis / Proliferation,0.933,High,Included
+Gene_25,EXO1,209805_at,ENSG00000174252,Exonuclease 1,DNA Mismatch Repair,0.920,Moderate,Included
+Gene_26,KIF2C,209408_at,ENSG00000142945,Kinesin Family Member 2C,Mitotic Spindle Assembly,0.934,High,Included
+Gene_27,MELK,204825_at,ENSG00000165304,Maternal Embryonic Leucine Zipper Kinase,Stemness / Proliferation,0.929,Moderate,Included
+Gene_28,NDC80,204170_s_at,ENSG00000080888,NDC80 Kinetochore Complex Component,Mitotic Chromosome Segregation,0.941,High,Included
+Gene_29,PTTG1,203554_x_at,ENSG00000164611,PTTG1 Securin,Chromatid Separation,0.936,High,Included
+Gene_30,UBE2C,202954_at,ENSG00000175063,Ubiquitin Conjugating Enzyme E2 C,Ubiquitin Proteasome System,0.957,High,Included
